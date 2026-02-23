@@ -1,0 +1,10 @@
+backend/node_modules
+frontend/node_modules
+/public/build
+/public/hot
+frontend/public/storage
+/dist/
+frontend/.env
+backend/.env
+.env.backup
+.env.production
